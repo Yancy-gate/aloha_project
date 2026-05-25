@@ -1,0 +1,12 @@
+/data
+/docs
+/logs
+/results
+/venv__pycache__/ 
+*.pyc 
+.ipynb_checkpoints/ 
+venv/ 
+logs/ 
+results/ 
+models/ 
+results_final/ 
